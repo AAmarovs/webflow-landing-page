@@ -20,7 +20,7 @@ This project was designed and built in Webflow as a responsive landing page. Bec
 
 ## Live project
 
-Live URL: to be added.
+Live URL: https://psihologicheskaya-praktika.webflow.io/
 
 ## Notes
 
